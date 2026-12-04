@@ -8,13 +8,12 @@
 ---
 
 ### About Me
--  Currently building **Full Stack Internal Systems** for **PMCare**
+-  Building **Full Stack Systems**
 -  Learning **CI/CD Pipelines, Cloud & DevOps**
 -  Open to collaborating on **Open Source Projects**
 -  Based in **Malaysia**
--  Studies at **Universiti Tun Hussein Onn Malaysia (UTHM), Bachelor In Multimedia Computing**
 -  Reach me at **ikmalahmadworkspace@gmail.com**
--  Portfolio: [ikmallahmad.tech](https://ikmallahmad.tech)
+-  Portfolio: [ikmalahmad.my](https://ikmalahmad.my)
 
 ---
 
